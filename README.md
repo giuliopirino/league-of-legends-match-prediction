@@ -46,3 +46,8 @@ An example of leakage would be:
 - Gold difference at 15 minutes from the same match being predicted
 
 This information happens during the match and would artificially inflate model performance.
+
+
+Data from Oracle elixir website
+
+https://oracleselixir.com/about
